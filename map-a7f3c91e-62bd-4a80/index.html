@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antwerp Zoo map</title>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="/Antwerp-Zoo/https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<style>
+  html, body { height: 100%; margin: 0; }
+  #map { width: 100%; height: 100%; }
+</style>
+</head>
+<body>
+
+<div id="map"></div>
+
+<script>
+  // Map (Leaflet Quick Start Guide)
+  var map = L.map('map').setView([51.2162, 4.4235], 17);
+
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    referrerPolicy: 'strict-origin-when-cross-origin',
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+
+  // ---- Jungleshop ----
+  L.marker([51.217256, 4.422130], { title: "Jungleshop" }).addTo(map)
+    .bindPopup('<b>Jungleshop</b><br>' +
+      '' +
+       '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/jungleshop-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/jungleshop.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/jungleshop.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/jungleshop.mp4"></video><br>' +
+      // '<a href="articles/jungleshop.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Flamingoplein ----
+  L.marker([51.217460, 4.422552], { title: "Flamingoplein" }).addTo(map)
+    .bindPopup('<b>Flamingoplein</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/flamingoplein-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/flamingoplein.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/flamingoplein.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/flamingoplein.mp4"></video><br>' +
+      // '<a href="articles/flamingoplein.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Entrance ----
+  L.marker([51.217722, 4.423133], { title: "Entrance" }).addTo(map)
+    .bindPopup('<b>Entrance</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/entrance-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/entrance.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/entrance.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/entrance.mp4"></video><br>' +
+      // '<a href="articles/entrance.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Historic gate ----
+  L.marker([51.217510, 4.421764], { title: "Historic gate" }).addTo(map)
+    .bindPopup('<b>Historic gate</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/historic-gate-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/historic-gate.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/historic-gate.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/historic-gate.mp4"></video><br>' +
+      // '<a href="articles/historic-gate.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Flemish Garden ----
+  L.marker([51.218025, 4.423849], { title: "Flemish Garden" }).addTo(map)
+    .bindPopup('<b>Flemish Garden</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/flemish-garden-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/flemish-garden.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/flemish-garden.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/flemish-garden.mp4"></video><br>' +
+      // '<a href="articles/flemish-garden.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Kangaroo ----
+  L.marker([51.217940, 4.424261], { title: "Kangaroo" }).addTo(map)
+    .bindPopup('<b>Kangaroo</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/kangaroo-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/kangaroo.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/kangaroo.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/kangaroo.mp4"></video><br>' +
+      // '<a href="articles/kangaroo.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- South American Birds ----
+  L.marker([51.217418, 4.424428], { title: "South American Birds" }).addTo(map)
+    .bindPopup('<b>South American Birds</b><br>' +
+      '' +
+       '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/south-american-birds-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/south-american-birds.jpg" style="width:280px;"><br>' +
+       '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/south-american-birds.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/south-american-birds.mp4"></video><br>' +
+      // '<a href="articles/south-american-birds.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Gorilla exterior exhibit ----
+  L.marker([51.216731, 4.424358], { title: "Gorilla exterior exhibit" }).addTo(map)
+    .bindPopup('<b>Gorilla exterior exhibit</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/gorilla-exterior-exhibit-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/gorilla-exterior-exhibit.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/gorilla-exterior-exhibit.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/gorilla-exterior-exhibit.mp4"></video><br>' +
+      // '<a href="articles/gorilla-exterior-exhibit.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Chimpansee exterior exhibit ----
+  L.marker([51.216908, 4.424573], { title: "Chimpansee exterior exhibit" }).addTo(map)
+    .bindPopup('<b>Chimpansee exterior exhibit</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/chimpansee-exterior-exhibit-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/chimpansee-exterior-exhibit.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/chimpansee-exterior-exhibit.wav"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/chimpansee-exterior-exhibit.mp4"></video><br>' +
+      // '<a href="articles/chimpansee-exterior-exhibit.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Chimpansee building interior ----
+  L.marker([51.21695817905874, 4.424001624123483], { title: "Chimpansee building interior" }).addTo(map)
+    .bindPopup('<b>Chimpansee building interior</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/chimpansee-building-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/chimpansee-building.jpg" style="width:280px;"><br>' +
+      '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/chimpansee-building.wav"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/chimpansee-building.mp4"></video><br>' +
+      // '<a href="articles/chimpansee-building.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Ape building exterior ----
+  L.marker([51.216658, 4.423902], { title: "Ape building exterior" }).addTo(map)
+    .bindPopup('<b>Ape building exterior</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/ape-building-exterior-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/ape-building-exterior.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/ape-building-exterior.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/ape-building-exterior.mp4"></video><br>' +
+      // '<a href="articles/ape-building-exterior.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- South-African penguins ----
+  L.marker([51.216804, 4.423510], { title: "South-African penguins" }).addTo(map)
+    .bindPopup('<b>South-African penguins</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/south-african-penguins-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/south-african-penguins.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/south-african-penguins.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/south-african-penguins.mp4"></video><br>' +
+      // '<a href="articles/south-african-penguins.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Egyptian Temple ----
+  L.marker([51.215672, 4.424735], { title: "Egyptian Temple" }).addTo(map)
+    .bindPopup('<b>Egyptian Temple</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/egyptian-temple-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/egyptian-temple.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/egyptian-temple.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/egyptian-temple.mp4"></video><br>' +
+      // '<a href="articles/egyptian-temple.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Elephant viewing deck 2 ----
+  L.marker([51.2154668302763, 4.42419455573695], { title: "Elephant viewing deck 2" }).addTo(map)
+    .bindPopup('<b>Elephant viewing deck 2</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/elephant-viewing-deck-2-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/elephant-viewing-deck-2.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/elephant-viewing-deck-2.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/elephant-viewing-deck-2.mp4"></video><br>' +
+      // '<a href="articles/elephant-viewing-deck-2.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Elephant viewing deck 1 ----
+  L.marker([51.215790, 4.423776], { title: "Elephant viewing deck 1" }).addTo(map)
+    .bindPopup('<b>Elephant viewing deck 1</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/elephant-viewing-deck-1-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/elephant-viewing-deck-1.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/elephant-viewing-deck-1.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/elephant-viewing-deck-1.mp4"></video><br>' +
+      // '<a href="articles/elephant-viewing-deck-1.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Vriesland ----
+  L.marker([51.21461572805991, 4.423237667194961], { title: "Vriesland" }).addTo(map)
+    .bindPopup('<b>Vriesland</b><br>' +
+      '' +
+      '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/vriesland-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/vriesland.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/vriesland.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/vriesland.mp4"></video><br>' +
+      // '<a href="articles/vriesland.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Aquarium entrance hall ----
+  L.marker([51.21454054132665, 4.42277833889611], { title: "Aquarium entrance hall" }).addTo(map)
+    .bindPopup('<b>Aquarium entrance hall</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/aquarium-entrance-hall-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/aquarium-entrance-hall.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/aquarium-entrance-hall.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/aquarium-entrance-hall.mp4"></video><br>' +
+      // '<a href="articles/aquarium-entrance-hall.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Aquarium center ----
+  L.marker([51.214467874701775, 4.422449768284392], { title: "Aquarium center" }).addTo(map)
+    .bindPopup('<b>Aquarium center</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/aquarium-center-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/aquarium-center.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/aquarium-center.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/aquarium-center.mp4"></video><br>' +
+      // '<a href="articles/aquarium-center.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Aquarium panoramic window ----
+  L.marker([51.21441242957097, 4.42214869031078], { title: "Aquarium panoramic window" }).addTo(map)
+    .bindPopup('<b>Aquarium panoramic window</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/aquarium-panoramic-window-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/aquarium-panoramic-window.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/aquarium-panoramic-window.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/aquarium-panoramic-window.mp4"></video><br>' +
+      // '<a href="articles/aquarium-panoramic-window.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Alligator ----
+  L.marker([51.21441179634495, 4.422091014422682], { title: "Alligator" }).addTo(map)
+    .bindPopup('<b>Alligator</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/alligator-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/alligator.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/alligator.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/alligator.mp4"></video><br>' +
+      // '<a href="articles/alligator.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Reptile enclosure ----
+  L.marker([51.2144382955715, 4.422360548100183], { title: "Reptile enclosure" }).addTo(map)
+    .bindPopup('<b>Reptile enclosure</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/reptile-enclosure-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/reptile-enclosure.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/reptile-enclosure.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/reptile-enclosure.mp4"></video><br>' +
+      // '<a href="articles/reptile-enclosure.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- View on trainstation ----
+  L.marker([51.2148645524687, 4.421625676033425], { title: "View on trainstation" }).addTo(map)
+    .bindPopup('<b>View on trainstation</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/view-on-trainstation-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/view-on-trainstation.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/view-on-trainstation.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/view-on-trainstation.mp4"></video><br>' +
+      // '<a href="articles/view-on-trainstation.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Lion enclosure ----
+  L.marker([51.214872123606376, 4.421781594618732], { title: "Lion enclosure" }).addTo(map)
+    .bindPopup('<b>Lion enclosure</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/lion-enclosure-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/lion-enclosure.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/lion-enclosure.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/lion-enclosure.mp4"></video><br>' +
+      // '<a href="articles/lion-enclosure.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Construction ----
+  L.marker([51.21547411680548, 4.421915305510868], { title: "Construction" }).addTo(map)
+    .bindPopup('<b>Construction</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/construction-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/construction.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/construction.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/construction.mp4"></video><br>' +
+      // '<a href="articles/construction.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Sturgeons ----
+  L.marker([51.21471396661859, 4.423217165754823], { title: "Sturgeons" }).addTo(map)
+    .bindPopup('<b>Sturgeons</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/sturgeons-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/sturgeons.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/sturgeons.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/sturgeons.mp4"></video><br>' +
+      // '<a href="articles/sturgeons.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Zebra and Rhino ----
+  L.marker([51.215098718332094, 4.42357658174475], { title: "Zebra and Rhino" }).addTo(map)
+    .bindPopup('<b>Zebra and Rhino</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/zebra-and-rhino-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/zebra-and-rhino.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/zebra-and-rhino.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/zebra-and-rhino.mp4"></video><br>' +
+      // '<a href="articles/zebra-and-rhino.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Aviary platform ----
+  L.marker([51.21586903565228, 4.425186826065412], { title: "Aviary platform" }).addTo(map)
+    .bindPopup('<b>Aviary platform</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/aviary-platform-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/aviary-platform.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/aviary-platform.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/aviary-platform.mp4"></video><br>' +
+      // '<a href="articles/aviary-platform.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Bird hide ----
+  L.marker([51.21615522287888, 4.424978259177135], { title: "Bird hide" }).addTo(map)
+    .bindPopup('<b>Bird hide</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/bird-hide-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/bird-hide.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/bird-hide.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/bird-hide.mp4"></video><br>' +
+      // '<a href="articles/bird-hide.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Savanne Restaurant window ----
+  L.marker([51.21621570622981, 4.424954790206011], { title: "Savanne Restaurant window" }).addTo(map)
+    .bindPopup('<b>Savanne Restaurant window</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/savanne-restaurant-window-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/savanne-restaurant-window.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/savanne-restaurant-window.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/savanne-restaurant-window.mp4"></video><br>' +
+      // '<a href="articles/savanne-restaurant-window.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Menu ----
+  L.marker([51.216478639674925, 4.4247542950862275], { title: "Menu" }).addTo(map)
+    .bindPopup('<b>Menu</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/menu-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/menu.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/menu.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/menu.mp4"></video><br>' +
+      // '<a href="articles/menu.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Giraffes ----
+  L.marker([51.21555477293194, 4.4251275484791135], { title: "Giraffes" }).addTo(map)
+    .bindPopup('<b>Giraffes</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/giraffes-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/giraffes.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/giraffes.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/giraffes.mp4"></video><br>' +
+      // '<a href="articles/giraffes.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Butterfly garden ----
+  L.marker([51.217964663959805, 4.422991171233977], { title: "Butterfly garden" }).addTo(map)
+    .bindPopup('<b>Butterfly garden</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/butterfly-garden-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/butterfly-garden.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/butterfly-garden.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/butterfly-garden.mp4"></video><br>' +
+      // '<a href="articles/butterfly-garden.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Hippopotamus interior ----
+  L.marker([51.216196230471915, 4.423131087755416], { title: "Hippopotamus interior" }).addTo(map)
+    .bindPopup('<b>Hippopotamus interior</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/hippopotamus-interior-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/hippopotamus-interior.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/hippopotamus-interior.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/hippopotamus-interior.mp4"></video><br>' +
+      // '<a href="articles/hippopotamus-interior.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Caves ----
+  L.marker([51.21644166978982, 4.425096711802366], { title: "Caves" }).addTo(map)
+    .bindPopup('<b>Caves</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/caves-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/caves.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/caves.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/caves.mp4"></video><br>' +
+      // '<a href="articles/caves.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- Okapi ----
+  L.marker([51.217143307646296, 4.42358193592488], { title: "Okapi" }).addTo(map)
+    .bindPopup('<b>Okapi</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/okapi-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/okapi.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/okapi.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/okapi.mp4"></video><br>' +
+      // '<a href="articles/okapi.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+
+  // ---- rhino-store ----
+  L.marker([51.21496813265101, 4.423388539405613], { title: "Rhino-store" }).addTo(map)
+    .bindPopup('<b>Rhino-store</b><br>' +
+      '' +
+      // '<iframe width="280" height="200" allowfullscreen style="border-style:none;" src="/Antwerp-Zoo/https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://Billie-23.github.io/Antwerp-Zoo/photos/rhino-store-360.JPG"></iframe><br>' +
+      // '<img src="/Antwerp-Zoo/photos/rhino-store.jpg" style="width:280px;"><br>' +
+      // '<audio controls style="width:280px;" src="/Antwerp-Zoo/sounds/rhino-store.mp3"></audio><br>' +
+      // '<video controls style="width:280px;" src="/Antwerp-Zoo/videos/rhino-store.mp4"></video><br>' +
+      // '<a href="articles/rhino-store.pdf" target="_blank">Read the article (PDF)</a>' +
+      '');
+</script>
+
+</body>
+</html>
